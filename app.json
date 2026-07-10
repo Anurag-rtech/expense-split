@@ -2,6 +2,12 @@
   "expo": {
     "name": "Expense Split",
     "slug": "expense-split-app",
+    "sdkVersion": "52.0.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,7 +26,9 @@
       "versionCode": 1,
       "permissions": [
         "USE_BIOMETRIC",
-        "USE_FINGERPRINT"
+        "USE_FINGERPRINT",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
       ]
     },
     "plugins": [
@@ -34,8 +42,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "REPLACE_WITH_YOUR_EAS_PROJECT_ID"
+        "projectId": "54194c1e-561a-444a-bf42-14831c3d1bff"
       }
-    }
+    },
+    "owner": "anurag47"
   }
 }
